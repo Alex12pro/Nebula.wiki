@@ -2,7 +2,7 @@
 
 current roadmap:
 
-new backrounds
+custom image background
 
 proxy fixes
 
