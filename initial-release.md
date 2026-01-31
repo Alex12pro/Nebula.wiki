@@ -1,6 +1,4 @@
-Welcome to the Nebula wiki!
 
-This will be a roadmap for updates on the site.
 
 current roadmap:
 
