@@ -4,7 +4,7 @@ current roadmap:
 
 new backrounds
 
-about:blank tab in settings
+proxy fixes
 
 discord for main updates
 
